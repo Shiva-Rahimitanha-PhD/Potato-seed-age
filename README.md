@@ -22,6 +22,3 @@ python -m pytest
 - `seed_age.py`: the model
 - `test_seed_age.py`: checks on the model
 
-## How it was made
-
-The starter version was written with help from Claude, an AI assistant. Later changes are my own and are shown in the commit history.
